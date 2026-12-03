@@ -116,6 +116,8 @@ entities:
         mask: "00000000000000FFFF0000"  # [7],[8]
         endianness: little
         mapping:
+          - dps_val: 32766  # 0x7FFE: no reading, sent as the probe is docked
+            value: null
           - scale: 10
         unit: C
       - id: 131  # device_state_flag1
@@ -139,6 +141,8 @@ entities:
         mask: "000000000000000000FFFF"  # [9],[10
         endianness: little
         mapping:
+          - dps_val: 32766  # 0x7FFE: no reading, sent as the probe is docked
+            value: null
           - scale: 10
         unit: C
       - id: 131  # device_state_flag1
@@ -245,6 +249,8 @@ entities:
         mask: "00000000FFFF0000000000"  # [4],[5]
         endianness: little
         mapping:
+          - dps_val: 32766  # 0x7FFE: no reading, sent as the probe is docked
+            value: null
           - scale: 10
         unit: C
       - id: 131  # device_state_flag1
